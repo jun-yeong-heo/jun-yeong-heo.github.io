@@ -9,10 +9,10 @@
 
 main:
   - title: "Publications"
-  - url: /publications/
+    url: /publications/
 
   - title: "Awards"
-  - url: /awards/
+    url: /awards/
 
   # - title: "Talks"
   #   url: /talks/    
