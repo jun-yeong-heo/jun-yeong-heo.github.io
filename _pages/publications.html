@@ -9,6 +9,10 @@ author_profile: true
 
 <p><em>†First/Co-first author; *Corresponding author</em></p>
 
+<ol>
 {% for post in site.publications reversed %}
-  {% include archive-single.html %}
+  <li style="margin-bottom: 1em;">
+    {{ post.citation }}{% if post.paperurl %} [<a href="{{ post.paperurl }}" target="_blank" rel="noopener noreferrer">DOI</a>]{% endif %}
+  </li>
 {% endfor %}
+</ol>

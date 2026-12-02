@@ -38,9 +38,15 @@ Grant Contributions
 
 Publications
 ======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
+*†First/Co-first author; \*Corresponding author*
+
+<ol>
+{% for post in site.publications reversed %}
+  <li style="margin-bottom: 0.75em;">
+    {{ post.citation }}{% if post.paperurl %} [<a href="{{ post.paperurl }}" target="_blank" rel="noopener noreferrer">DOI</a>]{% endif %}
+  </li>
+{% endfor %}
+</ol>
 
 Awards and Honors
 ======
